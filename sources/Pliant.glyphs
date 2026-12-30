@@ -1,9 +1,12 @@
 {
 .appVersion = "4108";
+DisplayStrings = (
+"/dotaccentcomb iÁ/Gacute á/gacute"
+);
 classes = (
 {
 automatic = 1;
-code = "A Aacute Abreve Acaron Acircumflex Adieresis Adotbelow Agrave Amacron Aogonek Aring Astroke Atilde AE AEacute B Bdotbelow Bhook Bstroke C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent Chi-latin Cstroke D Eth Dcaron Dcroat Ddotbelow Dhook Dmacronbelow E Eacute Ebreve Ecaron Ecircumflex Ecircumflexdotbelow Edieresis Edotaccent Edotbelow Egrave Emacron Emacronacute Emacrongrave Eogonek Eopen Etilde Schwa Ezh Ezhcaron F G Gbreve Gcaron Gcircumflex Gcommaaccent Gdotaccent Glottalstop Gmacron Gstroke H Hbar Hbrevebelow Hcaron Hcircumflex Hdotbelow I Iacute Ibreve Icapitalsmall Icaron Icircumflex Idieresis Idotaccent Idotbelow Igrave Imacron Iogonek Iota-latin Istroke Itilde IJ J Jcircumflex K Kacute Kcaron Kcommaaccent Kdotbelow Khook Kmacronbelow L Lacute Lambdastroke Lbar Lbelt Lcaron Lcommaaccent Ldot Ldotbelow Lmacronbelow Lmiddletilde Lslash M Macute Mdotbelow N Nacute Ncaron Ncommaaccent Ndotaccent Ndotbelow Ngrave Nlefthook Nmacronbelow Ntilde Eng O Oacute Obarred Obreve Ocaron Ocircumflex Ocircumflexdotbelow Odieresis Odotbelow Ograve Ohungarumlaut Omacron Omacronacute Omacrongrave Oogonek Oogonekmacron Oopen Oslash Oslashacute Otilde OE P Thorn Q R Racute Rcaron Rcommaaccent Rdotbelow Rmacronbelow S Sacute Saltillo Scaron Scedilla Scircumflex Scommaaccent Sdotaccent Sdotbelow Germandbls T Tbar Tcaron Tcedilla Tcommaaccent Tdiagonalstroke Tdotbelow Tmacronbelow U Uacute Ubreve Ucaron Ucircumflex Udieresis Udotbelow Ugrave Uhungarumlaut Umacron Uogonek Upsilon-latin Uring Utilde V Gamma-latin W Wacute Wcircumflex Wdieresis Wgrave X Y Yacute Ycircumflex Ydieresis Ydotaccent Ydotbelow Ygrave Yhook Ytilde Z Zacute Zcaron Zcircumflex Zdotaccent Zdotbelow Zmacronbelow Lcommaaccent.loclMAH Ncommaaccent.loclMAH A-cy Be-cy Ve-cy Ge-cy Gje-cy Geupturn-cy Gedescender-cy Gestroke-cy Gemiddlehook-cy De-cy Ie-cy Iegrave-cy Io-cy Zhe-cy Ze-cy Ii-cy Iishort-cy Iigrave-cy Iishorttail-cy Ka-cy Kje-cy El-cy Em-cy En-cy O-cy Pe-cy Er-cy Es-cy Te-cy U-cy Ushort-cy Ef-cy Ha-cy Tse-cy Che-cy Sha-cy Shcha-cy Dzhe-cy Hardsign-cy Yeru-cy Softsign-cy Lje-cy Nje-cy Dze-cy E-cy Ereversed-cy I-cy Yi-cy Je-cy Tshe-cy Yu-cy Ya-cy Dje-cy Yat-cy Yusbig-cy Fita-cy Izhitsa-cy Zhedescender-cy Zedescender-cy Kadescender-cy Kaverticalstroke-cy Kastroke-cy Kabashkir-cy Endescender-cy EnGe-cy Pemiddlehook-cy Pedescender-cy Haabkhasian-cy Esdescender-cy Tedescender-cy Ustraight-cy Ustraightstroke-cy Hadescender-cy Tetse-cy Chedescender-cy Cheverticalstroke-cy Shha-cy Shhadescender-cy Cheabkhasian-cy Chedescenderabkhasian-cy Palochka-cy Zhebreve-cy Kahook-cy Eltail-cy Enhook-cy Entail-cy Chekhakassian-cy Emtail-cy Abreve-cy Adieresis-cy Aie-cy Iebreve-cy Schwa-cy Schwadieresis-cy Zhedieresis-cy Zedieresis-cy Dzeabkhasian-cy Imacron-cy Idieresis-cy Odieresis-cy Obarred-cy Obarreddieresis-cy Edieresis-cy Umacron-cy Udieresis-cy Uhungarumlaut-cy Chedieresis-cy Yerudieresis-cy Gestrokehook-cy Hahook-cy Hastroke-cy Reversedze-cy Elhook-cy We-cy Semisoftsign-cy Ertick-cy Tje-cy EnLeftHook-cy Eldescender-cy De-cy.loclBGR El-cy.loclBGR Ef-cy.loclBGR Alpha Beta Gamma Delta Epsilon Zeta Eta Theta Iota Kappa Lambda Mu Nu Xi Omicron Pi Rho Sigma Tau Upsilon Phi Chi Psi Omega Alphatonos Epsilontonos Etatonos Iotatonos Omicrontonos Upsilontonos Omegatonos Iotadieresis Upsilondieresis Alphapsili Alphadasia Alphapsilivaria Alphadasiavaria Alphapsilioxia Alphadasiaoxia Alphapsiliperispomeni Alphadasiaperispomeni Alphavaria Alphaoxia Epsilonpsili Epsilondasia Epsilonpsilivaria Epsilondasiavaria Epsilonpsilioxia Epsilondasiaoxia Epsilonvaria Epsilonoxia Etapsili Etadasia Etapsilivaria Etadasiavaria Etapsilioxia Etadasiaoxia Etapsiliperispomeni Etadasiaperispomeni Etavaria Etaoxia Iotapsili Iotadasia Iotapsilivaria Iotadasiavaria Iotapsilioxia Iotadasiaoxia Iotapsiliperispomeni Iotadasiaperispomeni Iotavaria Iotaoxia Omicronpsili Omicrondasia Omicronpsilivaria Omicrondasiavaria Omicronpsilioxia Omicrondasiaoxia Omicronvaria Omicronoxia Upsilondasia Upsilondasiavaria Upsilondasiaoxia Upsilondasiaperispomeni Upsilonvaria Upsilonoxia Omegapsili Omegadasia Omegapsilivaria Omegadasiavaria Omegapsilioxia Omegadasiaoxia Omegapsiliperispomeni Omegadasiaperispomeni Omegavaria Omegaoxia";
+code = "A Aacute Abreve Acaron Acircumflex Adieresis Adotbelow Agrave Amacron Aogonek Aring Astroke Atilde AE AEacute B Bdotbelow Bhook Bstroke C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent Chi-latin Cstroke D Eth Dcaron Dcroat Ddotbelow Dhook Dmacronbelow E Eacute Ebreve Ecaron Ecircumflex Ecircumflexdotbelow Edieresis Edotaccent Edotbelow Egrave Emacron Emacronacute Emacrongrave Eogonek Eopen Etilde Schwa Ezh Ezhcaron F G Gacute Gbreve Gcaron Gcircumflex Gcommaaccent Gdotaccent Glottalstop Gmacron Gstroke H Hbar Hbrevebelow Hcaron Hcircumflex Hdotbelow I Iacute Ibreve Icapitalsmall Icaron Icircumflex Idieresis Idotaccent Idotbelow Igrave Imacron Iogonek Iota-latin Istroke Itilde IJ J Jcircumflex K Kacute Kcaron Kcommaaccent Kdotbelow Khook Kmacronbelow L Lacute Lambdastroke Lbar Lbelt Lcaron Lcommaaccent Ldot Ldotbelow Lmacronbelow Lmiddletilde Lslash M Macute Mdotbelow N Nacute Ncaron Ncommaaccent Ndotaccent Ndotbelow Ngrave Nlefthook Nmacronbelow Ntilde Eng O Oacute Obarred Obreve Ocaron Ocircumflex Ocircumflexdotbelow Odieresis Odotbelow Ograve Ohungarumlaut Omacron Omacronacute Omacrongrave Oogonek Oogonekmacron Oopen Oslash Oslashacute Otilde OE P Thorn Q R Racute Rcaron Rcommaaccent Rdotbelow Rmacronbelow S Sacute Saltillo Scaron Scedilla Scircumflex Scommaaccent Sdotaccent Sdotbelow Germandbls T Tbar Tcaron Tcedilla Tcommaaccent Tdiagonalstroke Tdotbelow Tmacronbelow U Uacute Ubreve Ucaron Ucircumflex Udieresis Udotbelow Ugrave Uhungarumlaut Umacron Uogonek Upsilon-latin Uring Utilde V Gamma-latin W Wacute Wcircumflex Wdieresis Wgrave X Y Yacute Ycircumflex Ydieresis Ydotaccent Ydotbelow Ygrave Yhook Ytilde Z Zacute Zcaron Zcircumflex Zdotaccent Zdotbelow Zmacronbelow Lcommaaccent.loclMAH Ncommaaccent.loclMAH A-cy Be-cy Ve-cy Ge-cy Gje-cy Geupturn-cy Gedescender-cy Gestroke-cy Gemiddlehook-cy De-cy Ie-cy Iegrave-cy Io-cy Zhe-cy Ze-cy Ii-cy Iishort-cy Iigrave-cy Iishorttail-cy Ka-cy Kje-cy El-cy Em-cy En-cy O-cy Pe-cy Er-cy Es-cy Te-cy U-cy Ushort-cy Ef-cy Ha-cy Tse-cy Che-cy Sha-cy Shcha-cy Dzhe-cy Hardsign-cy Yeru-cy Softsign-cy Lje-cy Nje-cy Dze-cy E-cy Ereversed-cy I-cy Yi-cy Je-cy Tshe-cy Yu-cy Ya-cy Dje-cy Yat-cy Yusbig-cy Fita-cy Izhitsa-cy Zhedescender-cy Zedescender-cy Kadescender-cy Kaverticalstroke-cy Kastroke-cy Kabashkir-cy Endescender-cy EnGe-cy Pemiddlehook-cy Pedescender-cy Haabkhasian-cy Esdescender-cy Tedescender-cy Ustraight-cy Ustraightstroke-cy Hadescender-cy Tetse-cy Chedescender-cy Cheverticalstroke-cy Shha-cy Shhadescender-cy Cheabkhasian-cy Chedescenderabkhasian-cy Palochka-cy Zhebreve-cy Kahook-cy Eltail-cy Enhook-cy Entail-cy Chekhakassian-cy Emtail-cy Abreve-cy Adieresis-cy Aie-cy Iebreve-cy Schwa-cy Schwadieresis-cy Zhedieresis-cy Zedieresis-cy Dzeabkhasian-cy Imacron-cy Idieresis-cy Odieresis-cy Obarred-cy Obarreddieresis-cy Edieresis-cy Umacron-cy Udieresis-cy Uhungarumlaut-cy Chedieresis-cy Yerudieresis-cy Gestrokehook-cy Hahook-cy Hastroke-cy Reversedze-cy Elhook-cy We-cy Semisoftsign-cy Ertick-cy Tje-cy EnLeftHook-cy Eldescender-cy De-cy.loclBGR El-cy.loclBGR Ef-cy.loclBGR Alpha Beta Gamma Delta Epsilon Zeta Eta Theta Iota Kappa Lambda Mu Nu Xi Omicron Pi Rho Sigma Tau Upsilon Phi Chi Psi Omega Alphatonos Epsilontonos Etatonos Iotatonos Omicrontonos Upsilontonos Omegatonos Iotadieresis Upsilondieresis Alphapsili Alphadasia Alphapsilivaria Alphadasiavaria Alphapsilioxia Alphadasiaoxia Alphapsiliperispomeni Alphadasiaperispomeni Alphavaria Alphaoxia Epsilonpsili Epsilondasia Epsilonpsilivaria Epsilondasiavaria Epsilonpsilioxia Epsilondasiaoxia Epsilonvaria Epsilonoxia Etapsili Etadasia Etapsilivaria Etadasiavaria Etapsilioxia Etadasiaoxia Etapsiliperispomeni Etadasiaperispomeni Etavaria Etaoxia Iotapsili Iotadasia Iotapsilivaria Iotadasiavaria Iotapsilioxia Iotadasiaoxia Iotapsiliperispomeni Iotadasiaperispomeni Iotavaria Iotaoxia Omicronpsili Omicrondasia Omicronpsilivaria Omicrondasiavaria Omicronpsilioxia Omicrondasiaoxia Omicronvaria Omicronoxia Upsilondasia Upsilondasiavaria Upsilondasiaoxia Upsilondasiaperispomeni Upsilonvaria Upsilonoxia Omegapsili Omegadasia Omegapsilivaria Omegadasiavaria Omegapsilioxia Omegadasiaoxia Omegapsiliperispomeni Omegadasiaperispomeni Omegavaria Omegaoxia";
 name = Uppercase;
 }
 );
@@ -65,7 +68,7 @@ Tag = wdth;
 );
 }
 );
-date = "2026-10-07 23:12:49 +0000";
+date = "2026-12-30 17:49:55 +0000";
 designer = "Jona Saucedo";
 designerURL = "http://nonfoundry.com";
 familyName = Pliant;
@@ -4012,7 +4015,7 @@ unicode = 0108;
 },
 {
 glyphname = Cdotaccent;
-lastChange = "2026-04-22 03:41:31 +0000";
+lastChange = "2026-12-30 17:41:43 +0000";
 layers = (
 {
 components = (
@@ -4021,7 +4024,7 @@ name = C;
 },
 {
 name = dotaccent;
-transform = "{1, 0, 0, 1, 296, 206}";
+transform = "{1, 0, 0, 1, 293, 206}";
 }
 );
 layerId = "FD4D3FDD-DE85-408F-A52A-FF600B1C6101";
@@ -5822,7 +5825,7 @@ unicode = 00CB;
 },
 {
 glyphname = Edotaccent;
-lastChange = "2026-04-22 03:41:31 +0000";
+lastChange = "2026-12-30 17:41:43 +0000";
 layers = (
 {
 components = (
@@ -5831,7 +5834,7 @@ name = E;
 },
 {
 name = dotaccent;
-transform = "{1, 0, 0, 1, 219, 194}";
+transform = "{1, 0, 0, 1, 216, 194}";
 }
 );
 layerId = "FD4D3FDD-DE85-408F-A52A-FF600B1C6101";
@@ -7376,6 +7379,67 @@ rightMetricsKey = N;
 unicode = 0047;
 },
 {
+glyphname = Gacute;
+lastChange = "2026-12-30 17:47:28 +0000";
+layers = (
+{
+components = (
+{
+name = G;
+},
+{
+name = acute;
+transform = "{1, 0, 0, 1, 282, 206}";
+}
+);
+layerId = "FD4D3FDD-DE85-408F-A52A-FF600B1C6101";
+width = 710;
+},
+{
+components = (
+{
+name = G;
+},
+{
+name = acute;
+transform = "{1, 0, 0, 1, 352, 206}";
+}
+);
+layerId = "2AA43DF3-F741-4269-8311-3A3BEA5B2F2C";
+width = 850;
+},
+{
+components = (
+{
+name = G;
+},
+{
+name = acute;
+transform = "{1, 0, 0, 1, 307, 206}";
+}
+);
+layerId = m002;
+width = 826;
+},
+{
+components = (
+{
+name = G;
+},
+{
+name = acute;
+transform = "{1, 0, 0, 1, 352, 206}";
+}
+);
+layerId = "2B8C56A3-DCBD-4946-B3F7-595679620A89";
+width = 916;
+}
+);
+leftKerningGroup = KO_O;
+rightKerningGroup = KO_G;
+unicode = 01F4;
+},
+{
 glyphname = Gbreve;
 lastChange = "2026-04-22 03:41:31 +0000";
 layers = (
@@ -7621,7 +7685,7 @@ unicode = 0122;
 },
 {
 glyphname = Gdotaccent;
-lastChange = "2026-04-22 03:41:31 +0000";
+lastChange = "2026-12-30 17:41:43 +0000";
 layers = (
 {
 components = (
@@ -7630,7 +7694,7 @@ name = G;
 },
 {
 name = dotaccent;
-transform = "{1, 0, 0, 1, 323, 206}";
+transform = "{1, 0, 0, 1, 320, 206}";
 }
 );
 layerId = "FD4D3FDD-DE85-408F-A52A-FF600B1C6101";
@@ -9219,7 +9283,7 @@ KernOnName = Idieresis;
 },
 {
 glyphname = Idotaccent;
-lastChange = "2026-10-04 03:42:53 +0000";
+lastChange = "2026-12-30 17:41:43 +0000";
 layers = (
 {
 components = (
@@ -9228,7 +9292,7 @@ name = I;
 },
 {
 name = dotaccent;
-transform = "{1, 0, 0, 1, 31, 194}";
+transform = "{1, 0, 0, 1, 28, 194}";
 }
 );
 layerId = "FD4D3FDD-DE85-408F-A52A-FF600B1C6101";
@@ -12653,7 +12717,7 @@ unicode = 0145;
 },
 {
 glyphname = Ndotaccent;
-lastChange = "2026-04-22 03:41:31 +0000";
+lastChange = "2026-12-30 17:40:58 +0000";
 layers = (
 {
 components = (
@@ -12662,7 +12726,7 @@ name = N;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 272, 194}";
+transform = "{1, 0, 0, 1, 269, 194}";
 }
 );
 layerId = "FD4D3FDD-DE85-408F-A52A-FF600B1C6101";
@@ -12675,7 +12739,7 @@ name = N;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 281, 194}";
+transform = "{1, 0, 0, 1, 273, 194}";
 }
 );
 layerId = m002;
@@ -12688,7 +12752,7 @@ name = N;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 318, 194}";
+transform = "{1, 0, 0, 1, 315, 194}";
 }
 );
 layerId = "2AA43DF3-F741-4269-8311-3A3BEA5B2F2C";
@@ -17057,7 +17121,7 @@ unicode = 0218;
 },
 {
 glyphname = Sdotaccent;
-lastChange = "2026-04-22 03:41:31 +0000";
+lastChange = "2026-12-30 17:40:58 +0000";
 layers = (
 {
 components = (
@@ -17066,7 +17130,7 @@ name = S;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 248, 206}";
+transform = "{1, 0, 0, 1, 245, 206}";
 }
 );
 layerId = "FD4D3FDD-DE85-408F-A52A-FF600B1C6101";
@@ -17079,7 +17143,7 @@ name = S;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 242, 206}";
+transform = "{1, 0, 0, 1, 234, 206}";
 }
 );
 layerId = m002;
@@ -17092,7 +17156,7 @@ name = S;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 308, 206}";
+transform = "{1, 0, 0, 1, 305, 206}";
 }
 );
 layerId = "2AA43DF3-F741-4269-8311-3A3BEA5B2F2C";
@@ -20329,7 +20393,7 @@ unicode = 0178;
 },
 {
 glyphname = Ydotaccent;
-lastChange = "2026-04-22 03:41:31 +0000";
+lastChange = "2026-12-30 17:40:58 +0000";
 layers = (
 {
 components = (
@@ -20338,7 +20402,7 @@ name = Y;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 250, 194}";
+transform = "{1, 0, 0, 1, 247, 194}";
 }
 );
 layerId = "FD4D3FDD-DE85-408F-A52A-FF600B1C6101";
@@ -20351,7 +20415,7 @@ name = Y;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 279, 194}";
+transform = "{1, 0, 0, 1, 271, 194}";
 }
 );
 layerId = m002;
@@ -20364,7 +20428,7 @@ name = Y;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 310, 194}";
+transform = "{1, 0, 0, 1, 307, 194}";
 }
 );
 layerId = "2AA43DF3-F741-4269-8311-3A3BEA5B2F2C";
@@ -21032,7 +21096,7 @@ unicode = 1E90;
 },
 {
 glyphname = Zdotaccent;
-lastChange = "2026-04-22 03:41:31 +0000";
+lastChange = "2026-12-30 17:41:43 +0000";
 layers = (
 {
 components = (
@@ -21041,7 +21105,7 @@ name = Z;
 },
 {
 name = dotaccent;
-transform = "{1, 0, 0, 1, 295, 194}";
+transform = "{1, 0, 0, 1, 292, 194}";
 }
 );
 layerId = "FD4D3FDD-DE85-408F-A52A-FF600B1C6101";
@@ -24546,7 +24610,7 @@ unicode = 0109;
 },
 {
 glyphname = cdotaccent;
-lastChange = "2026-04-22 03:41:31 +0000";
+lastChange = "2026-12-30 17:41:43 +0000";
 layers = (
 {
 components = (
@@ -24555,7 +24619,7 @@ name = c;
 },
 {
 name = dotaccent;
-transform = "{1, 0, 0, 1, 212, 12}";
+transform = "{1, 0, 0, 1, 209, 12}";
 }
 );
 layerId = "FD4D3FDD-DE85-408F-A52A-FF600B1C6101";
@@ -26892,7 +26956,7 @@ unicode = 00EB;
 },
 {
 glyphname = edotaccent;
-lastChange = "2026-04-22 03:41:31 +0000";
+lastChange = "2026-12-30 17:40:58 +0000";
 layers = (
 {
 components = (
@@ -26901,7 +26965,7 @@ name = e;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 214, 12}";
+transform = "{1, 0, 0, 1, 211, 12}";
 }
 );
 layerId = "FD4D3FDD-DE85-408F-A52A-FF600B1C6101";
@@ -26914,7 +26978,7 @@ name = e;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 177, 12}";
+transform = "{1, 0, 0, 1, 169, 12}";
 }
 );
 layerId = m002;
@@ -26927,7 +26991,7 @@ name = e;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 281, 12}";
+transform = "{1, 0, 0, 1, 278, 12}";
 }
 );
 layerId = "2AA43DF3-F741-4269-8311-3A3BEA5B2F2C";
@@ -28502,6 +28566,67 @@ KernOnName = g;
 };
 },
 {
+glyphname = gacute;
+lastChange = "2026-12-30 17:42:39 +0000";
+layers = (
+{
+components = (
+{
+name = g;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 176, 11}";
+}
+);
+layerId = "FD4D3FDD-DE85-408F-A52A-FF600B1C6101";
+width = 539;
+},
+{
+components = (
+{
+name = g;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 250, 11}";
+}
+);
+layerId = "2AA43DF3-F741-4269-8311-3A3BEA5B2F2C";
+width = 688;
+},
+{
+components = (
+{
+name = g;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 210, 12}";
+}
+);
+layerId = m002;
+width = 669;
+},
+{
+components = (
+{
+name = g;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 263, 12}";
+}
+);
+layerId = "2B8C56A3-DCBD-4946-B3F7-595679620A89";
+width = 762;
+}
+);
+leftKerningGroup = KO_g;
+rightKerningGroup = KO_g;
+unicode = 01F5;
+},
+{
 glyphname = "gamma-latin";
 lastChange = "2026-04-22 03:41:31 +0000";
 layers = (
@@ -28956,7 +29081,7 @@ unicode = 0123;
 },
 {
 glyphname = gdotaccent;
-lastChange = "2026-04-22 03:41:31 +0000";
+lastChange = "2026-12-30 17:41:43 +0000";
 layers = (
 {
 components = (
@@ -28965,7 +29090,7 @@ name = g;
 },
 {
 name = dotaccent;
-transform = "{1, 0, 0, 1, 217, 11}";
+transform = "{1, 0, 0, 1, 214, 11}";
 }
 );
 layerId = "FD4D3FDD-DE85-408F-A52A-FF600B1C6101";
@@ -30222,7 +30347,7 @@ unicode = 1E25;
 },
 {
 glyphname = i;
-lastChange = "2026-10-04 03:42:53 +0000";
+lastChange = "2026-12-30 17:40:53 +0000";
 layers = (
 {
 components = (
@@ -30231,7 +30356,7 @@ name = idotless;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 30, 12}";
+transform = "{1, 0, 0, 1, 27, 12}";
 }
 );
 layerId = "FD4D3FDD-DE85-408F-A52A-FF600B1C6101";
@@ -30244,7 +30369,7 @@ name = idotless;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 24, 12}";
+transform = "{1, 0, 0, 1, 16, 12}";
 }
 );
 layerId = m002;
@@ -30257,7 +30382,7 @@ name = idotless;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 30, 12}";
+transform = "{1, 0, 0, 1, 27, 12}";
 }
 );
 layerId = "2AA43DF3-F741-4269-8311-3A3BEA5B2F2C";
@@ -30270,7 +30395,7 @@ name = idotless;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 24, 12}";
+transform = "{1, 0, 0, 1, 16, 12}";
 }
 );
 layerId = "2B8C56A3-DCBD-4946-B3F7-595679620A89";
@@ -30711,7 +30836,7 @@ unicode = 00EF;
 },
 {
 glyphname = idotaccent;
-lastChange = "2026-04-22 03:41:31 +0000";
+lastChange = "2026-12-30 17:40:58 +0000";
 layers = (
 {
 components = (
@@ -30720,7 +30845,7 @@ name = idotless;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 30, 12}";
+transform = "{1, 0, 0, 1, 27, 12}";
 }
 );
 layerId = "FD4D3FDD-DE85-408F-A52A-FF600B1C6101";
@@ -30733,7 +30858,7 @@ name = idotless;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 24, 12}";
+transform = "{1, 0, 0, 1, 16, 12}";
 }
 );
 layerId = m002;
@@ -30746,7 +30871,7 @@ name = idotless;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 30, 12}";
+transform = "{1, 0, 0, 1, 27, 12}";
 }
 );
 layerId = "2AA43DF3-F741-4269-8311-3A3BEA5B2F2C";
@@ -30952,7 +31077,7 @@ unicode = 012B;
 },
 {
 glyphname = iogonek;
-lastChange = "2026-04-22 03:41:31 +0000";
+lastChange = "2026-12-30 17:40:58 +0000";
 layers = (
 {
 components = (
@@ -30961,7 +31086,7 @@ name = idotless;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 30, 12}";
+transform = "{1, 0, 0, 1, 27, 12}";
 },
 {
 name = ogonekcomb;
@@ -30978,7 +31103,7 @@ name = idotless;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 24, 12}";
+transform = "{1, 0, 0, 1, 16, 12}";
 },
 {
 name = ogonekcomb;
@@ -30995,7 +31120,7 @@ name = idotless;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 30, 12}";
+transform = "{1, 0, 0, 1, 27, 12}";
 },
 {
 name = ogonekcomb;
@@ -31649,7 +31774,7 @@ unicode = 0133;
 },
 {
 glyphname = j;
-lastChange = "2026-10-04 03:42:53 +0000";
+lastChange = "2026-12-30 17:40:58 +0000";
 layers = (
 {
 components = (
@@ -31658,7 +31783,7 @@ name = jdotless;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 158, 0}";
+transform = "{1, 0, 0, 1, 155, 0}";
 }
 );
 layerId = "FD4D3FDD-DE85-408F-A52A-FF600B1C6101";
@@ -31671,7 +31796,7 @@ name = jdotless;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 87, 0}";
+transform = "{1, 0, 0, 1, 79, 0}";
 }
 );
 layerId = m002;
@@ -34748,7 +34873,7 @@ unicode = 0146;
 },
 {
 glyphname = ndotaccent;
-lastChange = "2026-04-22 03:41:31 +0000";
+lastChange = "2026-12-30 17:40:58 +0000";
 layers = (
 {
 components = (
@@ -34757,7 +34882,7 @@ name = n;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 206, 12}";
+transform = "{1, 0, 0, 1, 203, 12}";
 }
 );
 layerId = "FD4D3FDD-DE85-408F-A52A-FF600B1C6101";
@@ -34770,7 +34895,7 @@ name = n;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 211, 12}";
+transform = "{1, 0, 0, 1, 203, 12}";
 }
 );
 layerId = m002;
@@ -34783,7 +34908,7 @@ name = n;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 276, 12}";
+transform = "{1, 0, 0, 1, 273, 12}";
 }
 );
 layerId = "2AA43DF3-F741-4269-8311-3A3BEA5B2F2C";
@@ -39401,7 +39526,7 @@ unicode = 0219;
 },
 {
 glyphname = sdotaccent;
-lastChange = "2026-04-22 03:41:31 +0000";
+lastChange = "2026-12-30 17:40:58 +0000";
 layers = (
 {
 components = (
@@ -39410,7 +39535,7 @@ name = s;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 182, 12}";
+transform = "{1, 0, 0, 1, 179, 12}";
 }
 );
 layerId = "FD4D3FDD-DE85-408F-A52A-FF600B1C6101";
@@ -39423,7 +39548,7 @@ name = s;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 160, 12}";
+transform = "{1, 0, 0, 1, 152, 12}";
 }
 );
 layerId = m002;
@@ -39436,7 +39561,7 @@ name = s;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 232, 12}";
+transform = "{1, 0, 0, 1, 229, 12}";
 }
 );
 layerId = "2AA43DF3-F741-4269-8311-3A3BEA5B2F2C";
@@ -42912,7 +43037,7 @@ unicode = 00FF;
 },
 {
 glyphname = ydotaccent;
-lastChange = "2026-04-22 03:41:31 +0000";
+lastChange = "2026-12-30 17:40:58 +0000";
 layers = (
 {
 components = (
@@ -42921,7 +43046,7 @@ name = y;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 230, 0}";
+transform = "{1, 0, 0, 1, 227, 0}";
 }
 );
 layerId = "FD4D3FDD-DE85-408F-A52A-FF600B1C6101";
@@ -42934,7 +43059,7 @@ name = y;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 221, 0}";
+transform = "{1, 0, 0, 1, 213, 0}";
 }
 );
 layerId = m002;
@@ -42947,7 +43072,7 @@ name = y;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 280, 0}";
+transform = "{1, 0, 0, 1, 277, 0}";
 }
 );
 layerId = "2AA43DF3-F741-4269-8311-3A3BEA5B2F2C";
@@ -43665,7 +43790,7 @@ unicode = 1E91;
 },
 {
 glyphname = zdotaccent;
-lastChange = "2026-04-22 03:41:31 +0000";
+lastChange = "2026-12-30 17:40:58 +0000";
 layers = (
 {
 components = (
@@ -43674,7 +43799,7 @@ name = z;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 204, 0}";
+transform = "{1, 0, 0, 1, 201, 0}";
 }
 );
 layerId = "FD4D3FDD-DE85-408F-A52A-FF600B1C6101";
@@ -43687,7 +43812,7 @@ name = z;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 160, 0}";
+transform = "{1, 0, 0, 1, 152, 0}";
 }
 );
 layerId = m002;
@@ -43700,7 +43825,7 @@ name = z;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, 267, 0}";
+transform = "{1, 0, 0, 1, 264, 0}";
 }
 );
 layerId = "2AA43DF3-F741-4269-8311-3A3BEA5B2F2C";
@@ -135841,13 +135966,13 @@ R = NoKerning;
 },
 {
 glyphname = dotaccentcomb;
-lastChange = "2026-10-03 20:20:35 +0000";
+lastChange = "2026-12-30 17:40:55 +0000";
 layers = (
 {
 anchors = (
 {
 name = _Top;
-position = "{54, 520}";
+position = "{57, 520}";
 }
 );
 layerId = "FD4D3FDD-DE85-408F-A52A-FF600B1C6101";
@@ -135856,19 +135981,19 @@ paths = (
 closed = 1;
 nodes = (
 "30 567 LINE",
-"78 567 LINE",
-"78 652 LINE",
+"84 567 LINE",
+"84 652 LINE",
 "30 652 LINE"
 );
 }
 );
-width = 108;
+width = 114;
 },
 {
 anchors = (
 {
 name = _Top;
-position = "{125, 520}";
+position = "{133, 520}";
 }
 );
 layerId = m002;
@@ -135876,20 +136001,20 @@ paths = (
 {
 closed = 1;
 nodes = (
-"26 567 LINE",
-"224 567 LINE",
-"224 700 LINE",
-"26 700 LINE"
+"30 567 LINE",
+"236 567 LINE",
+"236 700 LINE",
+"30 700 LINE"
 );
 }
 );
-width = 250;
+width = 266;
 },
 {
 anchors = (
 {
 name = _Top;
-position = "{54, 520}";
+position = "{57, 520}";
 }
 );
 layerId = "2AA43DF3-F741-4269-8311-3A3BEA5B2F2C";
@@ -135898,19 +136023,19 @@ paths = (
 closed = 1;
 nodes = (
 "30 567 LINE",
-"78 567 LINE",
-"78 652 LINE",
+"84 567 LINE",
+"84 652 LINE",
 "30 652 LINE"
 );
 }
 );
-width = 108;
+width = 114;
 },
 {
 anchors = (
 {
 name = _Top;
-position = "{125, 520}";
+position = "{133, 520}";
 }
 );
 layerId = "2B8C56A3-DCBD-4946-B3F7-595679620A89";
@@ -135918,14 +136043,14 @@ paths = (
 {
 closed = 1;
 nodes = (
-"26 567 LINE",
-"224 567 LINE",
-"224 700 LINE",
-"26 700 LINE"
+"30 567 LINE",
+"236 567 LINE",
+"236 700 LINE",
+"30 700 LINE"
 );
 }
 );
-width = 250;
+width = 266;
 }
 );
 unicode = 0307;
@@ -138860,13 +138985,13 @@ unicode = 00A8;
 },
 {
 glyphname = dotaccent;
-lastChange = "2026-04-22 03:41:31 +0000";
+lastChange = "2026-12-30 17:41:42 +0000";
 layers = (
 {
 anchors = (
 {
 name = _Top;
-position = "{54, 520}";
+position = "{57, 520}";
 }
 );
 layerId = "FD4D3FDD-DE85-408F-A52A-FF600B1C6101";
@@ -138875,19 +139000,19 @@ paths = (
 closed = 1;
 nodes = (
 "30 567 LINE",
-"78 567 LINE",
-"78 652 LINE",
+"84 567 LINE",
+"84 652 LINE",
 "30 652 LINE"
 );
 }
 );
-width = 108;
+width = 114;
 },
 {
 anchors = (
 {
 name = _Top;
-position = "{125, 520}";
+position = "{133, 520}";
 }
 );
 layerId = m002;
@@ -138895,20 +139020,20 @@ paths = (
 {
 closed = 1;
 nodes = (
-"26 567 LINE",
-"224 567 LINE",
-"224 700 LINE",
-"26 700 LINE"
+"30 567 LINE",
+"236 567 LINE",
+"236 700 LINE",
+"30 700 LINE"
 );
 }
 );
-width = 250;
+width = 266;
 },
 {
 anchors = (
 {
 name = _Top;
-position = "{54, 520}";
+position = "{57, 520}";
 }
 );
 layerId = "2AA43DF3-F741-4269-8311-3A3BEA5B2F2C";
@@ -138917,19 +139042,19 @@ paths = (
 closed = 1;
 nodes = (
 "30 567 LINE",
-"78 567 LINE",
-"78 652 LINE",
+"84 567 LINE",
+"84 652 LINE",
 "30 652 LINE"
 );
 }
 );
-width = 108;
+width = 114;
 },
 {
 anchors = (
 {
 name = _Top;
-position = "{125, 520}";
+position = "{133, 520}";
 }
 );
 layerId = "2B8C56A3-DCBD-4946-B3F7-595679620A89";
@@ -138937,14 +139062,14 @@ paths = (
 {
 closed = 1;
 nodes = (
-"26 567 LINE",
-"224 567 LINE",
-"224 700 LINE",
-"26 700 LINE"
+"30 567 LINE",
+"236 567 LINE",
+"236 700 LINE",
+"30 700 LINE"
 );
 }
 );
-width = 250;
+width = 266;
 }
 );
 unicode = 02D9;
@@ -183447,5 +183572,5 @@ regenerateGroups = 1;
 };
 };
 versionMajor = 1;
-versionMinor = 200;
+versionMinor = 201;
 }
