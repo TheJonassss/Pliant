@@ -65,6 +65,11 @@ This license is available with a FAQ at https://openfontlicense.org
 
 ## Changelog
 
+**30 December 2026. Version 1.201**
+
+- Added Ǵ ǵ (U+01F4, U+01F5) for Karakalpak (Latin)
+- Fixed clipping of tall accented capitals (Å, Ů) on Windows
+
 **3 November 2026. Version 1.200**
 
 - Kerning improvements
@@ -74,8 +79,3 @@ This license is available with a FAQ at https://openfontlicense.org
 - Complete GF_Cyrillic_Pro
 - Renamed U+A7AE glyph / Icapitalsmall
 - Accented į ɨ і ị now drop their dot under top accents
-
-**30 December 2026. Version 1.201**
-
-- Added Ǵ ǵ (U+01F4, U+01F5) for Karakalpak (Latin)
-- Fixed clipping of tall accented capitals (Å, Ů) on Windows
